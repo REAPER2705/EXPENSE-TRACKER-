@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "id": "bcf827cd-1fe3-4c9a-bd84-6a33012c4962",
+    "userId": "513ed958-d8f3-465d-b68d-b886644e1a96",
+    "title": "lunch",
+    "amount": 500,
+    "category": "food",
+    "date": "2026-06-13",
+    "createdAt": "2026-06-13T13:27:44.289Z"
+  }
+]

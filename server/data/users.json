@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "id": "513ed958-d8f3-465d-b68d-b886644e1a96",
+    "name": "AKSHAT BHARDWAJ",
+    "email": "jaishreeram2705@gmail.com",
+    "password": "$2a$10$wSixYxzqY6FAL36DNOC84uiKpIO1tvTvUBb3gHCEp76.eljBM6HVC",
+    "preferredCurrency": "INR",
+    "monthlyIncome": 500000,
+    "onboarded": false,
+    "createdAt": "2026-06-13T13:27:02.384Z",
+    "updatedAt": "2026-06-13T13:27:20.228Z"
+  }
+]

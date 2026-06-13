@@ -289,4 +289,356 @@ Register route in app.js.
 
 Generate complete implementation.
 
-prompt 9:
+prompt 9:Implement Analytics Module.
+
+Create:
+
+- controllers/analyticsController.js
+- routes/analyticsRoutes.js
+
+Protected Route:
+
+GET /api/analytics
+
+Requirements:
+
+Read user expenses only.
+
+Generate:
+
+1. categoryBreakdown
+
+Example:
+
+{
+  food: 1200,
+  travel: 500,
+  shopping: 800
+}
+
+2. monthlyExpenses
+
+Group expenses by month.
+
+Example:
+
+{
+  "2026-01": 500,
+  "2026-02": 900
+}
+
+Requirements:
+
+- Handle empty datasets
+- Sort months chronologically
+- Ignore records from other users
+
+Register route in app.js.
+
+Generate complete implementation.
+
+           __frontend__
+
+prompt 10 A:Implement the frontend foundation using the existing project structure.
+
+Requirements:
+
+1. Configure React Router.
+
+2. Create route constants.
+
+3. Create AppRouter.jsx.
+
+4. Create ProtectedRoute.jsx.
+
+Behavior:
+
+If JWT token exists:
+- allow access
+
+If token missing:
+- redirect to /login
+
+5. Configure Axios instance.
+
+File:
+
+services/api.js
+
+Requirements:
+
+- baseURL from environment variable
+- Authorization header automatically attached
+- response interceptor for 401 errors
+
+6. Configure AuthContext.
+
+Store:
+
+- user
+- token
+- login()
+- logout()
+
+Persist token using localStorage.
+
+Generate complete implementation.
+
+prompt 10B:Create application layout components.
+
+Build:
+
+Navbar.jsx
+Sidebar.jsx
+Card.jsx
+Loader.jsx
+
+Requirements:
+
+Sidebar Navigation:
+
+- Dashboard
+- Expenses
+- Income
+- Analytics
+- Profile
+- Logout
+
+Layout should be responsive.
+
+Desktop:
+Sidebar visible
+
+Mobile:
+Collapsible sidebar
+
+Use Tailwind CSS.
+
+Generate complete implementation.
+
+prompt 10 C: Build Authentication Pages.
+
+Pages:
+
+SignupPage.jsx
+
+LoginPage.jsx
+
+ForgotPasswordPage.jsx
+
+Requirements:
+
+Signup:
+- name
+- email
+- password
+
+Login:
+- email
+- password
+
+Forgot Password:
+- email
+- new password
+
+Requirements:
+
+- React Hook Form
+- API integration
+- Validation
+- Loading state
+- Error state
+- Success messages
+
+Store JWT token after login.
+
+Redirect:
+
+Login → Dashboard
+
+Generate complete implementation.
+
+prompt 11:Build DashboardPage.jsx and dashboard components.
+
+Use API:
+
+GET /api/dashboard
+
+Response:
+
+{
+ totalIncome,
+ totalExpenses,
+ balance,
+ recentTransactions
+}
+
+Requirements:
+
+1. Create SummaryCard component.
+
+Display:
+- Total Income
+- Total Expenses
+- Balance
+
+2. Create RecentTransactions component.
+
+Display:
+- Type (income/expense)
+- Title or Source
+- Amount
+- Date
+
+Show latest 5 transactions.
+
+3. Create QuickActions component.
+
+Buttons:
+
+- Add Expense
+- Add Income
+
+Navigate to:
+- /expenses
+- /income
+
+4. Dashboard Page Requirements:
+
+- Loading state
+- Error state
+- Empty state
+
+5. Responsive design.
+
+6. Use Card component already created.
+
+Generate complete implementation.
+
+prompt 12:Build ExpensesPage and IncomePage.
+
+Expense Features:
+
+- ExpenseForm
+- ExpenseTable
+
+Income Features:
+
+- IncomeForm
+- IncomeTable
+
+Requirements:
+
+Expenses:
+
+GET /api/expenses
+POST /api/expenses
+PUT /api/expenses/:id
+DELETE /api/expenses/:id
+
+Income:
+
+GET /api/income
+POST /api/income
+PUT /api/income/:id
+DELETE /api/income/:id
+
+Features:
+
+1. Create record
+2. Edit record
+3. Delete record
+4. Confirmation dialog before delete
+5. Loading state
+6. Empty state
+7. Validation messages
+
+Use existing reusable components.
+
+Generate complete implementation.
+
+prompt 13: Build AnalyticsPage.jsx and analytics components.
+
+API:
+
+GET /api/analytics
+
+Response:
+
+{
+ categoryBreakdown,
+ monthlyExpenses
+}
+
+Requirements:
+
+1. Create ExpensePieChart component.
+
+Display:
+- category distribution
+- percentage labels
+- legend
+
+2. Create MonthlyBarChart component.
+
+Display:
+- monthly expense totals
+
+3. Analytics Page:
+
+- Loading state
+- Error state
+- Empty state
+
+4. Use Recharts.
+
+5. Responsive charts.
+
+6. Use Card component.
+
+Generate complete implementation.
+
+prompt 14 :Build ProfilePage.jsx.
+
+APIs:
+
+GET /api/profile
+
+PUT /api/profile
+
+PUT /api/profile/change-password
+
+Features:
+
+1. View Profile
+
+Display:
+- Name
+- Email
+- Monthly Income
+- Preferred Currency
+
+2. Edit Profile
+
+Update:
+- Name
+- Monthly Income
+- Preferred Currency
+
+3. Change Password
+
+Fields:
+- Current Password
+- New Password
+- Confirm Password
+
+Requirements:
+
+- Validation
+- Success messages
+- Error messages
+- Loading state
+
+Use existing reusable components.
+
+Generate complete implementation.
